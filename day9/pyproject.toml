@@ -1,0 +1,12 @@
+[project]
+name = "day9"
+version = "0.1.0"
+description = "Single-agent vs Multi-agent system comparison using Groq LLM"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "groq>=1.7.0",
+    "python-dotenv>=1.0.1",
+    "tavily-python>=0.5.0",
+    "httpx>=0.28.0",
+]
